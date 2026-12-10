@@ -1,0 +1,26 @@
+
+text,intent
+"Good evening, I need help",greeting
+"Hello, can you assist me",greeting
+Hey there MediBot,greeting
+Are you open right now,clinic_hours
+What time do you stop receiving patients,clinic_hours
+Is the clinic available on Sunday,clinic_hours
+Do you have a laboratory,clinic_services
+Can patients receive vaccines there,clinic_services
+Do you offer dental care,clinic_services
+I need to see a doctor,appointment
+Can you arrange a consultation for me,appointment
+I want to reserve a visit for next week,appointment
+Which street is the clinic on,location
+Can you tell me how to get there,location
+I need your physical address,location
+How do I reach your customer care,contact
+Can you share a telephone contact,contact
+Where can I send an email,contact
+How do I recognize malaria,health_information
+What might cause persistent coughing,health_information
+Explain the warning signs of dehydration,health_information
+I appreciate your assistance,goodbye
+Talk to you another time,goodbye
+I am done asking questions,goodbye

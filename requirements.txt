@@ -1,0 +1,6 @@
+streamlit>=1.35.0
+langdetect
+deep-translator
+pandas
+scikit-learn
+joblib

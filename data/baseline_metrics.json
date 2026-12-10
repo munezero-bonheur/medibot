@@ -1,0 +1,15 @@
+{
+    "accuracy": 0.7083333333333334,
+    "test_examples": 24,
+    "training_examples": 64,
+    "intents": [
+        "appointment",
+        "clinic_hours",
+        "clinic_services",
+        "contact",
+        "goodbye",
+        "greeting",
+        "health_information",
+        "location"
+    ]
+}

@@ -1,0 +1,66 @@
+
+text,intent
+Hello,greeting
+Hi there,greeting
+Good morning,greeting
+Good afternoon,greeting
+Hey MediBot,greeting
+Is anyone available to help me,greeting
+I need some assistance,greeting
+How are you today,greeting
+When does the clinic open,clinic_hours
+What time do you start working,clinic_hours
+What are your opening hours,clinic_hours
+When does the clinic close,clinic_hours
+Are you open on Saturdays,clinic_hours
+Can I visit the clinic in the evening,clinic_hours
+What days are you available,clinic_hours
+Tell me your working schedule,clinic_hours
+What medical services are available,clinic_services
+What treatments do you offer,clinic_services
+Do you provide laboratory services,clinic_services
+Does the clinic offer vaccination,clinic_services
+Can I get a dental consultation,clinic_services
+Do you provide maternal healthcare,clinic_services
+Tell me about your clinic services,clinic_services
+Which departments are available,clinic_services
+How can I book an appointment,appointment
+I want to see a doctor,appointment
+Can I schedule a consultation,appointment
+How do I reserve a consultation,appointment
+I need to make a doctor's appointment,appointment
+Can I visit the doctor tomorrow,appointment
+How do I arrange a medical visit,appointment
+I would like to book a medical consultation,appointment
+Where is your clinic located,location
+Can you give me your clinic address,location
+How do I find your clinic,location
+Where can I find the hospital,location
+Please share your directions,location
+Which area is your clinic in,location
+How can I reach your clinic,location
+Tell me where you are located,location
+What is your phone number,contact
+How can I contact the clinic,contact
+Can I call the reception,contact
+What is your email address,contact
+How do I reach your staff,contact
+Please give me your contact details,contact
+How can I speak to someone at the clinic,contact
+I need the reception telephone number,contact
+What are the symptoms of malaria,health_information
+What causes headaches,health_information
+Why do people develop a cough,health_information
+What are common signs of dehydration,health_information
+Can you explain the symptoms of flu,health_information
+What should I know about high blood pressure,health_information
+Tell me about common causes of fever,health_information
+What are the signs of an infection,health_information
+Thank you,goodbye
+Thanks for your help,goodbye
+Goodbye,goodbye
+Bye MediBot,goodbye
+See you later,goodbye
+I have finished,goodbye
+That is all for today,goodbye
+Have a nice day,goodbye

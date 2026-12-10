@@ -1,0 +1,9 @@
+
+venv/
+__pycache__/
+*.pyc
+.env
+.streamlit/secrets.toml
+*.log
+*service_account*.json
+data/conversation_logs.csv
